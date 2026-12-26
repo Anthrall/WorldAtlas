@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WorldAtlas.Core/WorldAtlas.Core.csproj" />
+  <Project Path="WorldAtlas.Web/WorldAtlas.Web.csproj" />
+</Solution>
